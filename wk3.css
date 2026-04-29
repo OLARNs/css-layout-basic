@@ -1,0 +1,70 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition:
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.logo {
+  margin: 0;
+  font-weight: 800;
+  color: #2563eb;
+}
+
+.hint {
+  margin: 0;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.section {
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  font-weight: 600;
+  font-size: 15px;
+  color: white;
+  transition: transform 0.15s ease;
+}
+
+.section:hover {
+  transform: scale(1.02);
+}
+
+.section--blue {
+  background: #3b82f6;
+}
+
+.section--purple {
+  background: #8b5cf6;
+}
+
+.section--green {
+  background: #10b981;
+}
+
+.section--orange {
+  background: #f59e0b;
+}
